@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Neon</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+        font-family: Arial, sans-serif;
+        color: #0ff;
+        overflow-x: hidden;
+        text-align: center;
+    }
+
+    /* ----- CARROSSEL ----- */
+    .carousel-container {
+        position: relative;
+        width: 100%;
+        max-width: 200px;
+        margin: 10px auto;
+        overflow: hidden;
+        border-radius: 50px;
+        box-shadow: 0 0 25px #0ff;
+    }
+
+    .carousel-slide {
+        display: flex;
+        width: 100%;
+        animation: slide 12s infinite;
+    }
+
+    .carousel-slide img {
+        width: 100%;
+        border-radius: 15px;
+    }
+
+    @keyframes slide {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(0); }
+        
+        33% { transform: translateX(-100%); }
+        58% { transform: translateX(-100%); }
+        
+        66% { transform: translateX(-200%); }
+        91% { transform: translateX(-200%); }
+
+        100% { transform: translateX(0); }
+    }
+
+    /* ----- TEXTO ----- */
+.listas-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* espaço entre as duas listas */
+    flex-wrap: wrap; /* caso a tela seja pequena, quebra bonito */
+}
+
+.texto {
+    align-item: center;
+    font-size: 14px;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px 25px;
+    line-height: 1.8;
+    list-style: none;
+    color: #fff;
+
+    /* Fundo estilo "neon suave" */
+    background: rgba(0, 255, 255, 0.08);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+
+    /* Glow */
+    text-shadow: 0 0 10px #0ff;
+    box-shadow: 0 0 18px rgba(0, 255, 255, 0.4);
+    animation: glow 2s infinite alternate;
+}
+
+.texto li {
+    list-style: none;
+    margin-bottom: 8px;
+    padding-left: 5px;
+}
+
+    .textcorp {
+        color: white;
+    }
+    
+    .textcorp ul li {
+        list-style: none;
+    }
+    
+    /* ----- CONTADOR PULSANTE ----- */
+    #contador {
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        text-shadow: 0 0 15px #0ff;
+        animation: pulse 1.6s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+        0%   { transform: scale(1);     text-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
+        50%  { transform: scale(1.05);  text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff; }
+        100% { transform: scale(1);     text-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
+    }
+
+    /* ----- MÚSICA ESCONDIDA ----- */
+    audio {
+        display: none; /* Oculta completamente o player */
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- 🔥 CARROSSEL DE FOTOS -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src= "https://raw.githubusercontent.com/joelllopezs/Imgraw/refs/heads/main/IMG_20250912_123138723.jpg">
+            <img src="https://raw.githubusercontent.com/joelllopezs/Imgraw/refs/heads/main/IMG_20251002_131648717.jpg">
+            <img src="https://raw.githubusercontent.com/joelllopezs/Imgraw/refs/heads/main/IMG_20251027_130916769.jpg">
+        </div>
+    </div>
+
+    <!-- 🔥 TEXTO -->
+    <div class="texto">
+      <h1>Eiii dessa vez a cartinha vai ser um tantinho diferente ta? </h1>
+      
+        Meu amor, Eu te amo tah ? e vai além de algo carnal, 
+      pois:
+      
+<ul class="listas-container">
+  <li>💗 Amo estar contigo</li>
+  <li>🎧 Amo escutar sua voz</li>
+  <li>🤗 Amo seus abraços</li>
+  <li>👀 Amo seus olhos</li>
+  <li>💋 Amo seus beijos</li>
+  <li>😁 Amo seu sorriso</li>
+  <li>✨ Amo o seu jeitinho</li>
+  <li>💞 Amo quando me chama de seu, pois eu sou seu</li>
+  <li>❤️ Amo quando me chama de amor, de vida, de neném</li>
+  <li>🌟 Amo fazer as coisas contigo</li>
+  <li>😍 Amo quando me olha</li>
+  <li>😌 Amo quando mexe comigo</li>
+</ul>
+
+      
+    </div>
+    
+    <div class="textcorp">
+        Bom já posso dizer que com a maior certeza do mundo <br>
+        que você foi a melhor coisa que me aconteceu esse ano meu amor, <br>
+        espero que você ainda faça parte da minha vida futuramente, <br>
+        sabe pois a cada bom dia e a cada boa noite e por assim a cada dia que se passa na real ? <br>
+        fico cada vez mais apaixonado por você. Agradeço tanto a Deus por <br>
+        te colocar em minha vida então o que posso te prometer de minha parte: <br> 
+        
+        <ul>
+            <li>Ser sempre sincero contigo.</li>
+            <li>Nunca te decepcionar ou brincar contigo.</li>
+            <li>Sempre te fazer feliz.</li>
+            <li>E nunca te fazer duvidar de mim.</li>
+            <li>Nunca te deixar insegura do quanto eu te amo.</li>
+        </ul>
+        
+    </div>
+
+    <!-- 🔥 CONTADOR PULSANTE -->
+    <div id="contador"></div>
+    <br>
+     <br>
+     <br>
+    <p> e subindoooo <3 </p>
+     <br>
+
+    <!-- 🔥 MÚSICA (invisível) -->
+   
+     <audio src="BIN-Saturno.mp3" autoplay loop></audio>
+
+    
+
+    <!-- 🔥 SCRIPT DO CONTADOR -->
+    <script>
+        const inicio = new Date("2025-08-21 00:00:00");
+
+        function atualizarContador() {
+            const agora = new Date();
+            let diff = agora - inicio;
+
+            const segundosTotal = Math.floor(diff / 1000);
+            const minutosTotal  = Math.floor(segundosTotal / 60);
+            const horasTotal    = Math.floor(minutosTotal / 60);
+            const diasTotal     = Math.floor(horasTotal / 24);
+
+            const meses = Math.floor(diasTotal / 30);
+            const semanas = Math.floor((diasTotal % 30) / 7);
+            const dias = (diasTotal % 30) % 7;
+
+            const horas = horasTotal % 24;
+            const minutos = minutosTotal % 60;
+            const segundos = segundosTotal % 60;
+
+            document.getElementById("contador").innerHTML = `
+                Juntos há:<br><br>
+                <b>${meses}</b> meses, 
+                <b>${semanas}</b> semanas, 
+                <b>${dias}</b> dias,<br>
+                <b>${horas}</b> horas, 
+                <b>${minutos}</b> minutos e 
+                <b>${segundos}</b> segundos 💙
+            `;
+        }
+
+        setInterval(atualizarContador, 1000);
+        atualizarContador();
+    </script>
+
+</body>
+</html>
